@@ -428,9 +428,11 @@ body {
   color: #ff0000;
 }
 .contact .info .fa-discord {
-  color: #0000ff;
+  color: #5865f2;
 }
-
+.contact .info .fa-tiktok {
+  color: black
+} 
 /* End Contact */
 /* Start Footer */
 .footer {
